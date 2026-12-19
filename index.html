@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Cristian Camargo Filho">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self' file:; script-src 'self' file:; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="From Matter to Orbit · An interactive atlas of gravitation, orbital geometry and inverse problems by Cristian Camargo Filho. Explore 13 preprints, their evidence and connections.">
+<title>From Matter to Orbit · Research atlas</title>
+<link rel="stylesheet" href="atlas.css">
+<link rel="stylesheet" href="graph.css">
+<script defer src="papers.js"></script>
+<script defer src="chords.js"></script>
+<script defer src="graph.js"></script>
+<script defer src="atlas.js"></script>
+</head>
+<body id="top">
+<noscript>Ative o JavaScript para explorar o atlas. · Enable JavaScript to explore the atlas. <a href="https://doi.org/10.5281/zenodo.25134692">Volume I ↗</a></noscript>
+<header class="mast wrap">
+  <a class="brand" href="#top">
+    <svg width="37" height="31" viewBox="0 0 42 32" aria-hidden="true"><ellipse cx="21" cy="16" rx="21" ry="8" transform="rotate(-26 21 16)" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="17" r="6"/><circle cx="35" cy="4" r="3.3" fill="#bd5623"/></svg>
+    <span data-pt="Atlas de pesquisa">Research atlas</span>
+  </a>
+  <nav>
+    <a href="#volumes" data-pt="Volumes">Volumes</a>
+    <a href="#papers" data-pt="Artigos">Papers</a>
+    <a href="#graph" data-pt="Conexões">Connections</a>
+    <a href="#credits" data-pt="Créditos">Credits</a>
+  </nav>
+  <a id="language" href="?lang=pt-BR" hreflang="pt-BR">PT</a>
+</header>
+
+<main class="wrap">
+<section class="intro">
+  <div class="lead">
+    <div class="eyebrow" data-pt="Atlas público  /  Volumes I–III">Public atlas  /  Volumes I–III</div>
+    <h1 data-pt="Da matéria à órbita">From Matter to Orbit</h1>
+    <div class="author"><a href="https://orcid.org/0009-0001-9223-3965">Cristian Camargo Filho</a> <span>·</span> 2026</div>
+    <h2 data-pt="O que uma órbita revela sobre o interior de um corpo?">What can an orbit tell us about the inside of a body?</h2>
+    <p data-pt="Duas esferas podem produzir a mesma gravidade exterior e ter densidades diferentes. Neste exemplo, até as médias em todos os diâmetros coincidem. Desloque a linha de medição e veja onde a diferença aparece.">Two spheres can produce the same exterior gravity with different internal densities. In this example even the averages along every diameter match. Move the measurement line to see where the difference appears.</p>
+    <div class="actions"><a class="primary" href="#papers" id="read"></a><a href="#graph" data-pt="Ver o grafo de estudos →">Explore the graph →</a></div>
+  </div>
+  <figure id="chord">
+    <div class="instrument"><span class="eyebrow" data-pt="CHORDS  /  Corte no plano xz">CHORDS  /  Section in the xz plane</span>
+      <a href="https://doi.org/10.5281/zenodo.25396337" data-pt="Artigo e kit ↗">Paper & kit ↗</a>
+    </div>
+    <div class="display">
+      <div class="section-view">
+        <canvas id="disk" width="720" height="720" role="img"></canvas>
+        <div class="legend"><span>−6</span><i></i><span>+6</span></div>
+        <small data-pt="Diferença local · p.p.">Local difference · pp</small>
+      </div>
+      <div class="signal">
+        <span data-pt="Média A − B">Mean A − B</span>
+        <output for="offset" id="contrast"></output>
+        <svg viewBox="0 0 204 122" id="trace" aria-hidden="true">
+          <path d="M8 8H196 M8 112H196" stroke="#42606d" stroke-dasharray="2 4"/>
+          <path d="M8 71H196" stroke="#91afb5"/>
+          <path id="curve" stroke="#83d6c9" stroke-width="2.6" fill="none"/>
+          <path id="cursor" stroke="#fff" stroke-width="1.3" stroke-dasharray="3 3"/>
+          <circle id="reading" r="5" fill="#ffab6b" stroke="#102f44" stroke-width="1.5"/>
+        </svg>
+        <div class="extent"><span>0</span><span>z/R</span><span data-pt="0,9">0.9</span></div>
+        <strong id="interpret"></strong>
+      </div>
+    </div>
+    <label for="offset"><span data-pt="Altura da corda">Chord height</span><b id="height"></b></label>
+    <input type="range" min="0" id="offset" step="1">
+    <div id="presets"></div>
+    <figcaption data-pt="A cor mostra a diferença de densidade em cada ponto. A curva mostra a diferença entre as médias ao longo da linha, em pontos percentuais da densidade global.">Color shows the local density difference. The curve shows the difference of the two line averages in percentage points of bulk density.</figcaption>
+  </figure>
+</section>
+<section id="volumes" class="chapter">
+  <span class="eyebrow" data-pt="01  /  O percurso">01  /  The research path</span>
+  <h2 data-pt="Da matéria à órbita e de volta ao interior">From matter to orbit and back inside</h2>
+  <div id="volumesList"></div>
+  <details id="proof">
+    <summary data-pt="Por que todos os diâmetros podem falhar?">Why can every diameter fail?</summary>
+    <p data-pt="Uma corda liga dois pontos da superfície. Quando passa pelo centro, é um diâmetro. No exemplo de CHORDS, os interiores têm o mesmo fator angular e perfis radiais diferentes. A distância relativa ao centro é s = r/R.">A chord joins two points on the surface. A chord through the center is a diameter. In CHORDS the interiors share an angular factor but have different radial profiles. Write the relative distance from the center as s = r/R.</p>
+    <div class="pair"><span>f<sub>A</sub>(s) = 7s²/2 + 77s⁶/6</span><span>f<sub>B</sub>(s) = 15s⁴</span></div>
+    <p data-pt="De 0 a 1, a integral de cada perfil vale 3. Ao ponderar por s⁴, ambas valem 5/3. Nesta família, o primeiro empate preserva a média de cada diâmetro e o segundo preserva a inércia e o campo exterior. Uma corda deslocada atravessa outras proporções das camadas.">Both profiles integrate to 3 from 0 to 1. Weighted by s⁴, both integrate to 5/3. In this family the first equality preserves every diameter average, and the second preserves inertia and the exterior field. An offset chord samples the layers in different proportions.</p>
+    <div class="actions"><a href="#paper-EXTERIOR">EXTERIOR →</a><a href="#paper-CHORDS">CHORDS →</a></div>
+  </details>
+</section>
+<section id="papers" class="chapter">
+  <span class="eyebrow" data-pt="02  /  Preprints publicados">02  /  Published preprints</span>
+  <h2 data-pt="Qual pergunta você quer investigar?">Which question would you like to explore?</h2>
+  <p id="scope" data-pt="Abra uma pergunta para ver o resultado e seus limites. Os 26 PDFs e os 11 kits de reprodução ficam no Zenodo.">Open a question to see the finding and its limits. Zenodo hosts all 26 PDFs and 11 reproduction kits.</p>
+  <div id="filters" role="group"></div>
+  <div id="articles"></div>
+</section>
+<section id="graph" class="chapter">
+  <span class="eyebrow" data-pt="03  /  Mapa dos artigos">03  /  Paper map</span>
+  <h2 data-pt="Como os estudos se conectam?">How are the studies connected?</h2>
+  <p data-pt="Escolha dois artigos para seguir uma rota de leitura. Uma referência ou sugestão de leitura ajuda a percorrer a série. Cada aplicação exige conferir as hipóteses do estudo original.">Choose two papers to follow a reading path. Citations and reading suggestions help you explore the series. Each application requires checking the assumptions of the original study.</p>
+  <div id="map"></div>
+</section>
+</main>
+<footer class="wrap" id="credits">
+  <span class="eyebrow" data-pt="Autoria e fontes">Authorship and sources</span>
+  <h2>Cristian Camargo Filho</h2>
+  <p data-pt="Da matéria à órbita · 2026. Ideias, hipóteses e direção científica de Cristian Camargo Filho. Desenvolvimento tecnológico com a Zarpyon. Implementação e conferência interna com assistência de IA. A série reúne preprints. As demonstrações e simulações têm o alcance das hipóteses descritas em cada artigo.">From Matter to Orbit · 2026. Ideas, hypotheses and scientific direction by Cristian Camargo Filho. Technology development with Zarpyon. AI-assisted implementation and internal checks. This series consists of preprints. Each proof and simulation is limited to the assumptions in its paper.</p>
+  <div class="actions">
+    <a href="https://orcid.org/0009-0001-9223-3965">ORCID</a>
+    <a href="https://cristiancamargo.com/" data-pt="Contato">Contact</a>
+    <a href="https://www.linkedin.com/in/cristiancmrg/">LinkedIn</a>
+    <a href="https://github.com/cristiancmrg/from-matter-to-orbit-atlas">GitHub</a>
+    <a href="LICENSE.md" data-pt="Licença de estudo">Study license</a>
+    <a href="#top" data-pt="Voltar ao topo ↑">Back to top ↑</a>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,55 @@
+/* From Matter to Orbit · Reading routes. The dashed line also distinguishes reading links in print. */
+.atlas-map{
+  --am-ink:#102f44;--am-teal:#00685e;--am-rust:#a34219;--am-rule:#ccdcd7;
+  display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);
+  gap:clamp(20px,4vw,52px);align-items:start;color:var(--am-ink)
+}
+.atlas-map .am-view{grid-area:1/1;background:#fff;border:1px solid var(--am-rule);border-radius:14px;padding:3%}
+.atlas-map .am-view svg{display:block;width:100%;max-width:540px;margin:auto}
+.atlas-map .am-cite{color:var(--am-teal)}
+.atlas-map .am-read{color:var(--am-rust)}
+.atlas-map line{stroke:currentColor;stroke-width:1.8;opacity:.4}
+.atlas-map line.am-read{stroke-dasharray:6 3}
+.atlas-map line.am-on{stroke-width:3.6;opacity:1}
+.atlas-map g{cursor:pointer}
+.atlas-map rect{fill:#f7f9f8;stroke:#b2c9cc;stroke-width:1}
+.atlas-map text{font:700 15px ui-monospace,Consolas,monospace;fill:var(--am-ink);user-select:none}
+.atlas-map .am-stop rect{stroke:var(--am-teal);stroke-width:2;fill:#def1ec}
+.atlas-map .am-end rect{stroke:var(--am-ink);fill:var(--am-ink)}
+.atlas-map .am-end text{fill:white}
+.atlas-map g:hover rect,.atlas-map g:focus-visible rect{stroke:#c76121;stroke-width:3.2}
+.atlas-map .am-legend{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 20px;margin-top:12px;font-size:14px;font-weight:650}
+.atlas-map .am-legend span::before{content:"";display:inline-block;vertical-align:middle;width:22px;border-top:3px solid currentColor;margin-right:7px}
+.atlas-map .am-legend .am-read::before{border-top-style:dashed}
+.atlas-map .am-view p{font-size:14px;margin:13px 0 0;line-height:1.5;text-align:center}
+.atlas-map .am-panel{grid-area:1/2;align-self:center}
+.atlas-map .am-picks{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr);gap:9px;align-items:end}
+.atlas-map label{font-size:14px;font-weight:650}
+.atlas-map button,.atlas-map select{
+  border:1px solid #acc6c1;border-radius:6px;font-size:14px;font-weight:650;
+  background:#fff;color:var(--am-teal);min-height:42px;padding:7px 12px;cursor:pointer
+}
+.atlas-map select{display:block;width:100%;padding:6px;margin-top:5px}
+.atlas-map .am-picks button{font-size:21px;line-height:1;padding:0}
+.atlas-map button:hover,.atlas-map select:hover{background:#def1ec}
+.atlas-map .am-status{font-size:14px;color:var(--am-teal);margin:18px 0 15px}
+.atlas-map ol{margin:0 0 12px;padding:0 0 0 22px}
+.atlas-map li{padding:0 0 12px 5px}
+.atlas-map li::marker{color:#597285;font-weight:600}
+.atlas-map li a{font-size:15px;font-weight:700;text-underline-offset:3px}
+.atlas-map li span{display:inline-block;font-size:13px;margin-left:10px}
+.atlas-map li p{margin:5px 0 0;font-size:15px;line-height:1.44}
+@media(max-width:840px){
+  .atlas-map{display:flex;flex-direction:column;gap:0;max-width:560px;margin-inline:auto}
+  .atlas-map .am-panel{display:contents}
+  .atlas-map .am-picks{width:100%}
+  .atlas-map .am-view{order:1;margin-top:15px;width:100%;box-sizing:border-box}
+  .atlas-map .am-status,.atlas-map ol,.atlas-map .am-panel>button{order:2}
+}
+@media(max-width:400px){
+  .atlas-map .am-view{padding:3px 3px 12px}
+  .atlas-map .am-view p{margin-inline:9px}
+  .atlas-map .am-picks{gap:4px}
+  .atlas-map select{padding-inline:3px;font-size:13px}
+  .atlas-map .am-legend{font-size:12px;gap:6px 12px}
+}

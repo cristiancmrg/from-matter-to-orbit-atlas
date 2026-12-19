@@ -1,0 +1,150 @@
+/* Overview of volumes I–III. Keep the interactive figure readable from a local copy. */
+:root{
+ --ink:#102f44;--muted:#455f70;--teal:#00685e;--line:#ccdcd7;--wash:#e0f0eb;
+ --paper:#f8f8f3;--rust:#a34219;--book:Georgia,"Times New Roman",serif;
+ color:var(--ink);background:var(--paper);font:16px/1.55 "Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure,dl,dd{margin:0}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:var(--rust)}
+button,select,input{cursor:pointer;font:inherit;color:inherit}
+button,select,#language{background:transparent;border:1px solid #aec8c3;border-radius:6px}
+button:hover,select:hover,#language:hover{border-color:var(--teal);background:var(--wash)}
+:focus-visible{outline:3px solid #c76121;outline-offset:4px}
+h1,h2,h3{font-family:var(--book);text-wrap:balance;line-height:1.13;letter-spacing:-.024em}
+h1{font-size:clamp(40px,4.26vw,57px);margin:11px 0}
+h2{font-size:clamp(29px,3vw,39px);margin:9px 0 20px}
+h3{font-size:24px}
+p{max-width:75ch;color:var(--muted)}
+.eyebrow,.code,.brand{font-size:12px;letter-spacing:.11em;font-weight:750;text-transform:uppercase;color:var(--teal)}
+.actions,.mast,.brand,.mast nav,.instrument,#chord label,.extent,.legend,#presets,#filters{display:flex;align-items:center}
+.actions{flex-wrap:wrap;gap:12px 22px;margin-top:20px}
+.actions a,.mast a{font-weight:650;font-size:14px;text-decoration:none}
+.actions a:hover,.mast a:hover{text-decoration:underline}
+.actions .primary{padding:12px 19px;border-radius:6px;background:var(--teal);color:white}
+.actions .primary:hover{background:#004d47}
+.mast{padding:19px 0;border-bottom:1px solid var(--line);gap:32px}
+.brand{gap:11px;fill:currentColor;margin-right:auto}
+.mast nav{gap:27px}
+.mast nav a{color:var(--ink)}
+#language{padding:5px 11px}
+.intro{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);align-items:center;gap:5%}
+.intro{padding:clamp(30px,4vw,55px) 0}
+.author,.author a{font-size:14px;color:var(--muted)}
+.author span{padding:0 6px}
+.lead h2{font-size:clamp(27px,2.35vw,32px);margin:38px 0 14px}
+.lead p{font-size:clamp(16px,1.3vw,18px)}
+.lead .actions{margin-top:25px}
+#chord{
+ padding:23px 5%;border-radius:14px;color:#f5f8f6;
+ background-color:#102f44;
+ background-image:linear-gradient(#93c3ba0a 1px,transparent 1px),linear-gradient(90deg,#93c3ba0a 1px,transparent 1px);
+ background-size:24px 24px;
+}
+.instrument,#chord label,.extent{justify-content:space-between;gap:10px}
+#chord .eyebrow,#chord a,#height{color:#a0eadd}
+#chord a,#chord label,.signal{font-size:14px}
+#chord a:hover{color:white}
+#chord *:focus-visible{outline-color:#ffc798}
+.display{display:grid;grid-template-columns:52% 44%;gap:4%;align-items:center;margin:12px 0 18px}
+.section-view,.signal{text-align:center;min-width:0}
+#disk,#trace{display:block;margin:auto;width:100%;height:auto}
+#disk{max-width:244px}
+.legend{gap:6px;max-width:156px;margin:4px auto 0;color:white;font-size:12px}
+.legend i{flex:1;height:8px;border:1px solid #bad0d64a;border-radius:6px;background:linear-gradient(90deg,#033936,#006c64 30%,#faf8ef 50%,#ab431c 70%,#6d2107)}
+#chord small,.extent,figcaption{color:#c1d8e0;font-size:12px}
+#contrast,#height{font-variant-numeric:tabular-nums}
+#contrast{display:block;font-size:clamp(20px,1.97vw,27px);color:#ffba82;font-weight:650;letter-spacing:-.03em;white-space:nowrap}
+#trace,.extent{max-width:204px}
+#trace{margin-top:10px}
+.extent{padding:0 4%;margin:0 auto 8px}
+#offset{display:block;accent-color:#83d6c9;width:100%;margin:4px 0 10px;height:24px}
+#presets{gap:6px;flex-wrap:wrap}
+#presets button{flex:auto;border-color:#587983;padding:6px;font-size:13px;font-weight:600}
+#presets button:hover{background:#234a5a}
+#presets [aria-pressed=true],#presets [aria-pressed=true]:hover{color:var(--ink);background:#a0eadd;border-color:#a0eadd}
+figcaption{margin-top:15px;line-height:1.45;font-size:13px}
+.chapter,footer{border-top:1px solid var(--line);padding:46px 0;scroll-margin-top:5px}
+#volumesList{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5%;margin:27px 0}
+#volumesList article{display:flex;flex-direction:column;align-items:flex-start}
+#volumesList .instrument{width:100%;margin-bottom:12px}
+.roman{font:36px var(--book);color:var(--teal)}
+#volumesList svg{stroke:var(--teal);stroke-width:1.5;fill:none}
+.dot,.point{fill:var(--rust);stroke:var(--rust)}
+.point{fill:var(--paper);stroke-width:2.4}
+article p{margin:11px 0 17px}
+details{border-top:1px solid var(--line)}
+summary{display:flex;align-items:center;gap:14px;list-style:none;cursor:pointer;font-weight:650;padding:16px 6px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--teal);font-size:22px;line-height:1;margin-left:auto;font-weight:400}
+details[open]>summary::after{content:"−"}
+summary:hover,details[open]>summary{color:var(--teal)}
+#proof{margin:32px 0 -15px}
+#scope{margin-top:-8px}
+#filters{gap:9px;flex-wrap:wrap;margin:24px 0}
+#filters button{padding:8px 13px;font-size:14px;font-weight:600}
+#filters span{margin-left:5px;font-size:12px;opacity:.84}
+#filters [aria-pressed=true]{color:white;background:var(--teal);border-color:var(--teal)}
+#articles{border-bottom:1px solid var(--line);margin-bottom:27px}
+#articles .code{flex:0 0 110px}
+#articles details[open]{background:white}
+#articles details[open] summary{background:var(--wash)}
+.entry{padding:22px clamp(12px,2.3vw,32px) 30px}
+.entry h3{max-width:56ch}
+.entry a{overflow-wrap:anywhere}
+select{font-weight:600;color:var(--teal);padding:7px}
+footer .actions{margin:22px 0}
+footer p{font-size:15px;max-width:100ch}
+@media(max-width:980px){
+ .intro{gap:3%}
+ .mast,.mast nav{gap:18px}
+ #presets button{padding:7px 4px}
+ #contrast{font-size:18px}
+ #volumesList{gap:3%}
+}
+@media(max-width:830px){
+ .wrap{width:min(92%,670px)}
+ .intro,#volumesList{grid-template-columns:minmax(0,1fr);gap:30px}
+ .lead h2{margin-top:26px}
+ .chapter,footer{padding:34px 0}
+ .mast{flex-wrap:wrap;gap:10px;padding:14px 0}
+ .mast nav{order:3;width:100%;justify-content:space-between}
+ #volumesList .instrument{margin-bottom:6px}
+ #volumesList svg{height:44px}
+ #contrast{font-size:clamp(16px,4.7vw,26px)}
+}
+@media(max-width:480px){
+ .wrap{width:92%}
+ h1{font-size:clamp(31px,9vw,40px)}
+ .brand,.mast nav a,.eyebrow,.code{font-size:11.5px}
+ .mast nav{gap:4px}
+ #chord{padding:16px 4%}
+ #chord .eyebrow{font-size:10px;letter-spacing:.06em}
+ #chord a,#chord label,.signal,figcaption{font-size:12px}
+ #chord small,.legend,.extent{font-size:10px}
+ #presets{gap:4px}
+ #presets button{font-size:12px}
+ #filters{gap:5px}
+ #filters button{padding:7px 9px;font-size:13px}
+ summary{font-size:15px;gap:8px;padding-inline:3px}
+ #articles .code{flex-basis:78px;letter-spacing:.04em}
+ #articles summary{align-items:baseline}
+ .entry h3{font-size:21px}
+ .actions{gap:10px 14px}
+}
+
+[hidden]{display:none!important}
+#map{margin-top:23px}
+#proof p{margin:10px 0;max-width:92ch}
+.pair{display:flex;flex-wrap:wrap;gap:10px 32px;font:22px var(--book);color:var(--teal)}
+#articles details{scroll-margin-top:12px}
+.entry p{margin:13px 0}
+.knob{width:100%;margin:auto 0 15px;border-top:1px solid var(--line);padding-top:17px}
+.knob label{display:flex;justify-content:space-between;gap:8px;font-size:14px}
+.knob b{color:var(--teal)}
+.knob input{width:100%;margin:6px 0;accent-color:var(--teal)}
+.knob output{display:block;min-height:3em;font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
+#volumesList article>a{font-size:14px;font-weight:650}
+@media(max-width:830px){.knob output{min-height:0}}

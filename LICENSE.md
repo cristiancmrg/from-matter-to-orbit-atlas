@@ -1,0 +1,28 @@
+# Licença de estudo não comercial · Noncommercial study license
+
+**LicenseRef-FMTO-Study-1.0** · 18 de dezembro de 2026
+© 2026 Cristian Camargo Filho · [ORCID 0009-0001-9223-3965](https://orcid.org/0009-0001-9223-3965)
+
+**Contato para permissões** · [GitHub](https://github.com/cristiancmrg/) · [Cristian Camargo](https://cristiancamargo.com/) · [Desenvolvimento](https://cristiancamargo.dev/) · [LinkedIn](https://www.linkedin.com/in/cristiancmrg/)
+
+**Zarpyon** é a empresa responsável pelo desenvolvimento das tecnologias da série, conforme declaração do autor. Pedidos de licença devem ser dirigidos a Cristian Camargo Filho. O crédito técnico não transfere direitos.
+
+## Português
+
+1. **Alcance.** Esta autorização é gratuita, limitada, pessoal, não exclusiva e intransferível. Vale para quem recebeu legitimamente esta edição e apenas para as contribuições originais, identificadas nestes arquivos, sobre as quais o autor pode conceder direitos. Abrange texto, ilustrações, código e a organização protegida dos dados. Os demais direitos ficam reservados.
+2. **Estudo permitido.** Para estudo, ensino ou pesquisa sem finalidade comercial, o destinatário pode ler, fazer cópias privadas necessárias, anotar e analisar localmente os materiais. Pode executar os programas, testes e simulações fornecidos, de forma isolada, para conferir e reproduzir os resultados. Pode citar e discutir as conclusões, mantendo os créditos. Esta autorização não libera a distribuição dos arquivos.
+3. **Crédito.** Nos usos autorizados, mantenha os avisos, cite **Cristian Camargo Filho**, título, série, identificador e versão do artigo, além do DOI quando houver. Preserve os créditos e as condições dos autores anteriores. Identifique suas alterações e separe-as das conclusões originais.
+4. **Autorização prévia.** Qualquer utilização comercial de conteúdo protegido, inclusive em serviço pago, consultoria, treinamento comercial ou produto, exige autorização específica prévia e escrita do titular. Também a exigem a incorporação, adaptação ou integração do conteúdo protegido ou código em outro software, biblioteca, aplicativo, serviço, modelo de IA ou base de treinamento, mesmo gratuitos, e a redistribuição, publicação, sublicença ou entrega de adaptações a terceiros. A execução isolada do item 2 é permitida. O simples contato ou silêncio não concede autorização.
+5. **Limites.** Preservam-se as exceções legais, o domínio público e as licenças anteriores. Ideias, fatos, métodos e conceitos matemáticos em si ficam fora da licença. Trabalhos externos, dependências, dados de terceiros e edições já licenciadas seguem suas condições próprias. Não se exige licença para uma implementação independente apenas por aplicar um método não protegido. O autor solicita a citação acadêmica também nesses casos.
+6. **Pedido.** Solicite pelos canais acima, como o perfil no [GitHub](https://github.com/cristiancmrg/) indicando artigo, versão, arquivos, uso, forma de distribuição e finalidade comercial, se houver. A autorização depende da concordância escrita de quem detém os direitos aplicáveis. Não se concede endosso ou uso de marca. O texto em português prevalece em caso de divergência com a tradução.
+
+## English
+
+The author identifies **Zarpyon** as the company behind the technology developed for the series. Direct permission requests to Cristian Camargo Filho. This technical credit conveys no ownership.
+
+1. **Scope.** This free, limited, personal, nonexclusive and nontransferable permission applies to lawful recipients of this edition. It covers only original contributions identified here that the author is entitled to license, including text, illustrations, code and protected arrangements of data. All other rights are reserved.
+2. **Permitted study.** For noncommercial study, teaching or research, recipients may read, make necessary private copies, annotate and analyze the material locally. They may run the supplied software, tests and simulations in isolation to check and reproduce the results. They may cite and discuss the findings with credit. This permission does not cover distributing the files.
+3. **Credit.** Retain notices. Credit **Cristian Camargo Filho**, title, series, paper identifier and version, and DOI when assigned. Preserve earlier authors’ credits and terms. Identify changes and distinguish them from the original findings.
+4. **Prior authorization.** Commercial use of protected content, including in a paid service, consulting, commercial training or product, requires specific prior written permission from the rights holder. This also applies to incorporating, adapting or integrating protected content or code into other software, libraries, applications, services, AI models or training sets, even if free, and to redistribution, publication, sublicensing or delivery of adaptations to others. The isolated execution in clause 2 is permitted. Contact or silence alone conveys no permission.
+5. **Limits.** Statutory exceptions, the public domain and prior licenses remain intact. Ideas, facts, methods and mathematical concepts as such fall outside this license. External works, dependencies, third-party data and previously licensed editions keep their own terms. An independent implementation solely applying an unprotected method does not require this license. Academic citation is requested in those cases too.
+6. **Requests.** Use the contact channels above or the author’s profile on [GitHub](https://github.com/cristiancmrg/) with the paper, version, files, intended use, distribution and any commercial purpose. Permission depends on written consent from the applicable rights holders. No endorsement or trademark rights are granted. The Portuguese text controls if the translation differs.
