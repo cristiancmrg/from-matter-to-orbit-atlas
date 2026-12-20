@@ -1,5 +1,7 @@
 # From Matter to Orbit · Da matéria à órbita
 
+[Abrir o Atlas em português](https://cristiancamargo.com/research/from-matter-to-orbit/atlas/?lang=pt-BR) · [Open the Atlas in English](https://cristiancamargo.com/research/from-matter-to-orbit/atlas/?lang=en) · [Grafo dos artigos](https://cristiancamargo.com/research/from-matter-to-orbit/atlas/?lang=pt-BR#graph)
+
 **Cristian Camargo Filho** · [ORCID](https://orcid.org/0009-0001-9223-3965) · [Contato](https://cristiancamargo.com/) · [LinkedIn](https://www.linkedin.com/in/cristiancmrg/)
 
 How much can an orbit tell us about a body's interior? This bilingual atlas connects 13 preprints on gravitation, orbital geometry and inverse problems. Explore the links between the papers or move a chord through two spheres with identical exterior fields. Each entry links to its DOI, both editions and, where available, the reproduction kit hosted on Zenodo.
