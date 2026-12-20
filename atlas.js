@@ -87,14 +87,31 @@ const groups=[
 const order=groups.flatMap(g=>g[1])
 groups.unshift([L('All','Todos'),[...order,...published.map(p=>p.id).filter(k=>!order.includes(k))]])
 
+// Separate print releases keep the exact filenames of the deposited PDFs.
+const printBase='https://github.com/cristiancmrg/from-matter-to-orbit-atlas/releases/download/print-2026-12-20-'
+const languages=[lang.toUpperCase(),L('PT','EN')]
+function printOptions(p) {
+ return languages.map(k=>{
+  const name=new URL(p.pdf[k]).pathname.split('/').pop()
+  const title=k==='PT'?'Português':'English'
+  return '<div class="actions" role="group" aria-label="'+title+' · '+p.id+'">'+
+   '<span class="code">'+title+'</span>'+
+   link(printBase+'color/'+name,L('Color PDF','PDF colorido'))+
+   link(printBase+'bw/'+name,L('Black and white PDF','PDF preto e branco'))+'</div>'
+ }).join('')
+}
+
 $('filters').setAttribute('aria-label',L('Study topics','Temas de estudo'))
 $('filters').innerHTML=groups.map(([title,items],i)=>'<button type="button" data-group="'+i+'">'+title+' <span>'+items.length+'</span></button>').join('')
 $('articles').innerHTML=order.map(id=>{
  const p=papers.get(id)
  return '<details id="paper-'+id+'"><summary><span class="code">'+id+'</span><span>'+esc(questions[id])+'</span></summary>'+
   '<div class="entry"><h3>'+esc(p['title_'+lang])+'</h3><p>'+esc(p['summary_'+lang])+'</p>'+
+  '<p class="eyebrow">'+L('Print edition · 20 Dec 2026','Edição de impressão · 20 dez. 2026')+'</p>'+
+  printOptions(p)+
+  '<p class="eyebrow">'+L('Original preprint · Zenodo','Preprint original · Zenodo')+'</p>'+
   '<div class="actions">'+link('https://doi.org/'+p.doi,'DOI '+p.doi+' ↗')+
-  [lang.toUpperCase(),L('PT','EN')].map(k=>link(p.pdf[k],'PDF '+k)).join('')+
+  languages.map(k=>link(p.pdf[k],'PDF '+k)).join('')+
   (p.kit?link(p.kit,L('Reproduction kit','Kit de reprodução')):'')+
   link('#paper-'+id,L('Permalink','Link direto'))+'</div></div></details>'
 }).join('')

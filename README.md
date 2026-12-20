@@ -12,7 +12,13 @@ Quanto uma órbita revela sobre o interior de um corpo? Explore os três volumes
 
 Open `index.html` in a browser. The atlas uses relative links and runs locally without installing packages. Use `?lang=pt-BR` or `?lang=en`. Link directly to a paper with `#paper-CHORDS`, or to the reading map with `#graph`.
 
-Abra `index.html` no navegador. Use o botão de idioma para alternar entre português e inglês. A demonstração e o grafo funcionam offline. Os arquivos dos artigos ficam no Zenodo e precisam de conexão.
+Abra `index.html` no navegador. Use o botão de idioma para alternar entre português e inglês. A demonstração e o grafo funcionam offline. Os PDFs e kits precisam de conexão.
+
+## Print editions · Edições de impressão
+
+Each paper offers [color figures](https://github.com/cristiancmrg/from-matter-to-orbit-atlas/releases/tag/print-2026-12-20-color) and a [black and white version](https://github.com/cristiancmrg/from-matter-to-orbit-atlas/releases/tag/print-2026-12-20-bw) in both languages. The author revised the prose and layout for print. The DOI identifies the original Zenodo preprint. For a quotation from the print text, include the edition date, language and page. The series remains at the preprint stage.
+
+As cópias de 20 de dezembro de 2026 têm redação e composição revistas. Nas citações da edição de impressão, indique a data, o idioma e a página. O DOI remete à edição original no Zenodo, com as condições de uso de cada trabalho. A revisão para impressão não equivale a revisão por pares.
 
 - [I · Gravitation and Keplerian geometry](https://doi.org/10.5281/zenodo.25134692) · Relative RMS errors use the published rounded values at 4,096 points and the independent-sampling law at radius 1.5 R.
 - [II · Orbital eccentricity](https://doi.org/10.5281/zenodo.25142030) · Tangential launch for a circular orbit and propagation under true inverse-square gravity.
